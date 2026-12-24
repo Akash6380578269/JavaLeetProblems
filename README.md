@@ -404,6 +404,7 @@ I created this repository to:
 | [0172-factorial-trailing-zeroes](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0224-basic-calculator](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0319-bulb-switcher](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0343-integer-break/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0371-sum-of-two-integers/) | Medium |
@@ -1190,4 +1191,8 @@ I created this repository to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Akash6380578269/JavaLeetProblems/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
