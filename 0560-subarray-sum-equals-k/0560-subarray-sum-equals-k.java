@@ -9,7 +9,7 @@ class Solution {
             if (map.containsKey(prefixSum - k)) {
                 count += map.get(prefixSum - k);
             }
-            map.put(prefixSum, map.getOrDefault(prefixSum, 0) + 1);
+            map.put(prefixSum,map.getOrDefault(prefixSum,0)+1);
 
         }
         return count;
